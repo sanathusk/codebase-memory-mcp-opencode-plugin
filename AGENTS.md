@@ -1,0 +1,1 @@
+- This project uses `bun` as the package manager and runtime. Use `bun install` to install dependencies and `bun run build` to build.

@@ -14,6 +14,20 @@ Native OpenCode plugin for **`codebase-memory-mcp`**. It integrates with OpenCod
 
 ## Local Installation & Testing in OpenCode
 
+### Prerequisites
+
+```bash
+bun install
+```
+
+### Build
+
+```bash
+npm run build
+```
+
+The compiled plugin will be written to `dist/codebase-memory.js`.
+
 ### Option A: Local Plugin Directory (Project Scope)
 Copy the compiled plugin to your project's `.opencode/plugins/` directory:
 
