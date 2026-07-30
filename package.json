@@ -1,0 +1,31 @@
+{
+	"name": "@codebase-memory/opencode-plugin",
+	"version": "0.1.0",
+	"type": "module",
+	"description": "Native OpenCode plugin for codebase-memory-mcp providing hook-based search augmentation and context population",
+	"main": "dist/codebase-memory.js",
+	"module": "dist/codebase-memory.js",
+	"types": "dist/codebase-memory.d.ts",
+	"author": "DeusData",
+	"license": "MIT",
+	"keywords": [
+		"opencode",
+		"opencode-plugin",
+		"codebase-memory-mcp",
+		"mcp",
+		"hooks",
+		"context-population"
+	],
+	"scripts": {
+		"build": "bun build index.ts --outfile=dist/codebase-memory.js --target=bun --minify --format=esm",
+		"typecheck": "tsc --noEmit",
+		"test": "node --test",
+		"check": "bunx --bun @biomejs/biome check",
+		"check_fix": "bunx --bun @biomejs/biome check --write"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.5.6",
+		"bun-types": "^1.2.0",
+		"typescript": "^5.0.0"
+	}
+}
